@@ -1,0 +1,14 @@
+C:\Users\Alana\Dioo\SistemaHotel\bin\Debug\net9.0\SistemaHotel.exe
+C:\Users\Alana\Dioo\SistemaHotel\bin\Debug\net9.0\SistemaHotel.deps.json
+C:\Users\Alana\Dioo\SistemaHotel\bin\Debug\net9.0\SistemaHotel.runtimeconfig.json
+C:\Users\Alana\Dioo\SistemaHotel\bin\Debug\net9.0\SistemaHotel.dll
+C:\Users\Alana\Dioo\SistemaHotel\bin\Debug\net9.0\SistemaHotel.pdb
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.AssemblyInfoInputs.cache
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.AssemblyInfo.cs
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.csproj.CoreCompileInputs.cache
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.dll
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\refint\SistemaHotel.dll
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.pdb
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\SistemaHotel.genruntimeconfig.cache
+C:\Users\Alana\Dioo\SistemaHotel\obj\Debug\net9.0\ref\SistemaHotel.dll
